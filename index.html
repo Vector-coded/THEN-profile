@@ -29,6 +29,14 @@
             <i class="fas fa-user" aria-hidden="true"></i>
             <span>Profile</span>
         </a>
+        <a class="desktop-nav-link" href="#downloadContent">
+            <i class="fas fa-download" aria-hidden="true"></i>
+            <span>Download</span>
+        </a>
+        <a class="desktop-nav-link" href="#faqContent">
+            <i class="fas fa-circle-question" aria-hidden="true"></i>
+            <span>FAQ</span>
+        </a>
     </nav>
 
     <div id="drawerBackdrop" class="drawer-backdrop" aria-hidden="true"></div>
@@ -44,6 +52,20 @@
                 <span class="drawer-link-label">
                     <i class="fas fa-user drawer-link-icon" aria-hidden="true"></i>
                     <span>Profile</span>
+                </span>
+                <i class="fas fa-arrow-right drawer-link-arrow" aria-hidden="true"></i>
+            </a>
+            <a class="drawer-link" href="#downloadContent">
+                <span class="drawer-link-label">
+                    <i class="fas fa-download drawer-link-icon" aria-hidden="true"></i>
+                    <span>Download</span>
+                </span>
+                <i class="fas fa-arrow-right drawer-link-arrow" aria-hidden="true"></i>
+            </a>
+            <a class="drawer-link" href="#faqContent">
+                <span class="drawer-link-label">
+                    <i class="fas fa-circle-question drawer-link-icon" aria-hidden="true"></i>
+                    <span>FAQ</span>
                 </span>
                 <i class="fas fa-arrow-right drawer-link-arrow" aria-hidden="true"></i>
             </a>
@@ -184,6 +206,103 @@
         </div>
     </main>
 
+    <section id="downloadContent" class="route-page download-page relative z-10 mx-auto flex w-full flex-col" aria-labelledby="downloadTitle" tabindex="-1">
+        <header class="download-header">
+            <p class="faq-eyebrow">PROFILE ASSETS</p>
+            <h1 id="downloadTitle" class="destination-title">
+                <i class="fas fa-download" aria-hidden="true"></i>
+                <span>Downloads</span>
+            </h1>
+            <p class="destination-copy">Download the profile icons below as PNG images.</p>
+        </header>
+
+        <div class="download-grid">
+            <article class="download-card">
+                <div class="download-card-content">
+                    <img class="card-icon" src="Download/Download.png" alt="">
+                    <div class="card-text">
+                        <h2>Roblox Icon</h2>
+                        <p class="download-card-description">PNG image · profile icon</p>
+                    </div>
+                </div>
+                <a class="download-button" href="Download/Download.png" download="roblox-profile-icon.png">
+                    <i class="fas fa-download" aria-hidden="true"></i>
+                    <span>Download PNG</span>
+                </a>
+            </article>
+
+            <article class="download-card">
+                <div class="download-card-content">
+                    <img class="card-icon" src="Download/Download2.png" alt="">
+                    <div class="card-text">
+                        <h2>Discord Icon</h2>
+                        <p class="download-card-description">PNG image · profile icon</p>
+                    </div>
+                </div>
+                <a class="download-button" href="Download/Download2.png" download="discord-profile-icon.png">
+                    <i class="fas fa-download" aria-hidden="true"></i>
+                    <span>Download PNG</span>
+                </a>
+            </article>
+        </div>
+    </section>
+
+    <section id="faqContent" class="route-page faq-page relative z-10 mx-auto flex w-full flex-col" aria-labelledby="faqTitle" tabindex="-1">
+        <header class="faq-header">
+            <p class="faq-eyebrow">HELP CENTER</p>
+            <h1 id="faqTitle" class="destination-title">
+                <i class="fas fa-circle-question" aria-hidden="true"></i>
+                <span>Frequently Asked Questions</span>
+            </h1>
+            <p class="destination-copy">Answers about downloading and using the profile icons.</p>
+        </header>
+
+        <div class="faq-layout">
+            <nav class="faq-topics" aria-label="FAQ topics">
+                <button class="faq-topic is-active" type="button" aria-controls="faqDownloads" aria-pressed="true">
+                    <span>Downloads</span>
+                    <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                </button>
+                <button class="faq-topic" type="button" aria-controls="faqFiles" aria-pressed="false">
+                    <span>Files and devices</span>
+                    <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                </button>
+                <button class="faq-topic" type="button" aria-controls="faqTroubleshooting" aria-pressed="false">
+                    <span>Troubleshooting</span>
+                    <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                </button>
+            </nav>
+
+            <div class="faq-content">
+                <section id="faqDownloads" class="faq-panel" aria-labelledby="faqDownloadsTitle">
+                    <p class="faq-panel-kicker">DOWNLOADS</p>
+                    <h2 id="faqDownloadsTitle">How do I download an icon?</h2>
+                    <ol class="faq-steps">
+                        <li><span class="faq-step-content">Open the <a href="#downloadContent">Downloads</a> page from the menu.</span></li>
+                        <li><span class="faq-step-content">Choose the Roblox or Discord icon and select <strong>Download PNG</strong>.</span></li>
+                    </ol>
+                </section>
+
+                <section id="faqFiles" class="faq-panel" aria-labelledby="faqFilesTitle" hidden>
+                    <p class="faq-panel-kicker">FILES AND DEVICES</p>
+                    <h2 id="faqFilesTitle">What files are available?</h2>
+                    <ol class="faq-steps">
+                        <li><span class="faq-step-content">The page currently offers the Roblox and Discord icons as PNG images.</span></li>
+                        <li><span class="faq-step-content">Downloads work on desktop and mobile. Your browser may save the file or ask where to store it.</span></li>
+                    </ol>
+                </section>
+
+                <section id="faqTroubleshooting" class="faq-panel" aria-labelledby="faqTroubleshootingTitle" hidden>
+                    <p class="faq-panel-kicker">TROUBLESHOOTING</p>
+                    <h2 id="faqTroubleshootingTitle">The file opened instead of downloading. What should I do?</h2>
+                    <ol class="faq-steps">
+                        <li><span class="faq-step-content">Use your browser’s save or download option to store the PNG on your device.</span></li>
+                        <li><span class="faq-step-content">If the download still fails, check that your browser allows downloads from this site and try again.</span></li>
+                    </ol>
+                </section>
+            </div>
+        </div>
+    </section>
 
     <script src="script.js"></script>
 </body>

@@ -21,6 +21,8 @@ const audioFiles = [
         audio.loop = false;
 
         const profileContent = document.getElementById('profileContent');
+        const downloadContent = document.getElementById('downloadContent');
+        const faqContent = document.getElementById('faqContent');
         const menuButton = document.getElementById('menuButton');
         const drawerBackdrop = document.getElementById('drawerBackdrop');
         const sideDrawer = document.getElementById('sideDrawer');
@@ -81,7 +83,9 @@ const audioFiles = [
         };
 
         const routePages = new Map([
-            ['profileContent', profileContent]
+            ['profileContent', profileContent],
+            ['downloadContent', downloadContent],
+            ['faqContent', faqContent]
         ]);
         const animatePageEntry = (page) => {
             page.classList.remove('page-animate-in');
@@ -112,6 +116,18 @@ const audioFiles = [
             });
         });
 
+        const faqTopics = faqContent.querySelectorAll('.faq-topic');
+        faqTopics.forEach((topic) => {
+            topic.addEventListener('click', () => {
+                faqTopics.forEach((item) => {
+                    const panel = document.getElementById(item.getAttribute('aria-controls'));
+                    const isActive = item === topic;
+                    item.classList.toggle('is-active', isActive);
+                    item.setAttribute('aria-pressed', String(isActive));
+                    panel.hidden = !isActive;
+                });
+            });
+        });
 
         const getRandomVideoIndex = () => {
             if (videoQueue.length === 0) {
